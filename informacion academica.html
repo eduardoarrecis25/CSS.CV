@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Información Académica</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* NAVBAR */
+.navbar ul {
+    list-style: none;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navbar li a {
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #17acf0;
+    color: black;
+}
+
+/* TITULO */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* TARJETA */
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 25px #17acf0;
+}
+
+/* LISTA */
+.card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card li {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+/* BOTON */
+.volver {
+    text-align: center;
+    margin: 40px;
+}
+
+.volver a {
+    background: #17acf0;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver a:hover {
+    background: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<ul>
+<li><a href="index.html">Datos personales</a></li>
+<li><a href="presentacion.html">Presentación</a></li>
+<li><a href="experiencia laboral.html">Experiencia Laboral</a></li>
+<li><a href="pasatiempos.html">Pasatiempos</a></li>
+<li><a href="referencias.html">Referencias</a></li>
+<li><a href="registro.html">Registro</a></li>
+</ul>
+</nav>
+
+<h2>Información Académica</h2>
+
+<div class="container">
+    <div class="card">
+        <ul>
+            <li><b>Párvulos:</b> Escuela Rural Mixta Proyecto Colonias Unidas</li>
+            <li><b>Primaria:</b> Escuela Rural Mixta Proyecto Colonias Unidas</li>
+            <li><b>Básicos:</b> INEB El Calvario</li>
+            <li><b>Diversificado:</b> Instituto Profesional de Computación (IPC)</li>
+        </ul>
+    </div>
+</div>
+
+<div class="volver">
+    <a href="index.html">Volver al menú</a>
+</div>
+
+</body>
+</html>

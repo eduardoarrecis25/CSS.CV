@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Experiencia Laboral</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* NAVBAR */
+.navbar ul {
+    list-style: none;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navbar li a {
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #17acf0;
+    color: black;
+}
+
+/* TITULO */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+/* VIDEO */
+.multimedia {
+    text-align: center;
+    margin: 30px;
+}
+
+video {
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px #17acf0;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 600px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 25px #17acf0;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* LISTA DE TRABAJOS */
+.jobs {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.jobs:hover {
+    box-shadow: 0 0 25px #17acf0;
+}
+
+.jobs p {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* BOTON */
+.volver {
+    text-align: center;
+    margin: 40px;
+}
+
+.volver a {
+    background: #17acf0;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver a:hover {
+    background: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<ul>
+<li><a href="index.html">Datos personales</a></li>
+<li><a href="presentacion.html">Presentación</a></li>
+<li><a href="informacion academica.html">Información académica</a></li>
+<li><a href="experiencia laboral.html">Experiencia laboral</a></li>
+<li><a href="pasatiempos.html">Pasatiempos</a></li>
+<li><a href="referencias.html">Referencias</a></li>
+<li><a href="registro.html">Registro</a></li>
+</ul>
+</nav>
+
+<h2>Experiencia Laboral</h2>
+
+<div class="multimedia">
+    <video width="400" controls>
+        <source src="videos/trabajo.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <p>
+        En lo laboral me considero un trabajador dedicado y comprometido con mi trabajo.
+        Trato siempre de dar lo mejor de mí en cada tarea que realizo, buscando cumplir con mis responsabilidades
+        de manera eficiente. Me gusta aprender cosas nuevas y enfrentar desafíos, lo que me motiva a seguir creciendo profesionalmente.
+        Valoro el trabajo en equipo y la colaboración, ya que juntos podemos lograr mejores resultados.
+        Me esfuerzo por ser un empleado confiable y valioso.
+        </p>
+    </div>
+
+    <div class="jobs">
+        <p>Repartidor de cajas</p>
+        <p>Copiloto de camiones</p>
+        <p>Mudanzas a toda Guatemala</p>
+    </div>
+
+</div>
+
+<div class="volver">
+    <a href="index.html">Volver al menú</a>
+</div>
+
+</body>
+</html>

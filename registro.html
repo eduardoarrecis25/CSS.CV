@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* NAVBAR */
+.navbar ul {
+    list-style: none;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navbar li a {
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #17acf0;
+    color: black;
+}
+
+/* TITULO */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* FORMULARIO */
+form {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+form:hover {
+    box-shadow: 0 0 25px #17acf0;
+}
+
+/* CAMPOS */
+form ul {
+    list-style: none;
+    padding: 0;
+}
+
+form li {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* EFECTO */
+input:focus,
+textarea:focus {
+    box-shadow: 0 0 10px #17acf0;
+}
+
+/* BOTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #17acf0;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+}
+
+/* BOTON VOLVER */
+.volver {
+    text-align: center;
+    margin: 40px;
+}
+
+.volver a {
+    background: #17acf0;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver a:hover {
+    background: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<ul>
+<li><a href="index.html">Datos personales</a></li>
+<li><a href="presentacion.html">Presentación</a></li>
+<li><a href="informacion academica.html">Información académica</a></li>
+<li><a href="experiencia laboral.html">Experiencia laboral</a></li>
+<li><a href="pasatiempos.html">Pasatiempos</a></li>
+<li><a href="referencias.html">Referencias</a></li>
+<li><a href="registro.html">Registro</a></li>
+</ul>
+</nav>
+
+<h2>Formulario de Contacto</h2>
+
+<div class="container">
+<form action="https://formspree.io/f/xjgjljzq" method="post" >
+  <ul>
+    
+    <li>
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="user_name" required>
+    </li>
+
+    <li>
+      <label for="mail">Correo electrónico:</label>
+      <input type="email" id="mail" name="user_email" required>
+    </li>
+
+    <li>
+      <label for="msg">Mensaje:</label>
+      <textarea id="msg" name="user_message" required></textarea>
+    </li>
+
+    <li>
+      <button type="submit">Enviar Mensaje</button>
+    </li>
+
+  </ul>
+</form>
+</div>
+
+<div class="volver">
+    <a href="index.html">Volver al menú</a>
+</div>
+
+</body>
+</html>
